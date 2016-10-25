@@ -1,6 +1,6 @@
 #The New Lure Mechanic
-
-Players can now lure Animals towards them, if they are less then 10 blocks away from them.
+![](http://i.imgur.com/0vc0ej9.png)  
+Players can now lure Animals towards them, if they are less then 10 blocks away from them.  
 _The luring mechanic is affected by [animal affinity](https://github.com/ArtixAllMighty/Rpg-Addon-Beastmaster/wiki/Animal-Affinity)._  
 
 ## Attracting an Animal
