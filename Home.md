@@ -7,8 +7,8 @@ This is an Addon for Rpg Inventory ! get Rpg Inventory [here](https://github.com
 You can use the Sidebar to find info on specific Items.  
 
 or start exploring here :  
-[New Lure Mechanic]  
-[The Beastmaster]  
-[Items]  
+[New Lure Mechanic](https://github.com/ArtixAllMighty/Rpg-Addon-Beastmaster/wiki/Luring)  
+[The Beastmaster](https://github.com/ArtixAllMighty/Rpg-Addon-Beastmaster/wiki/BeastMaster)  
+[Items](https://github.com/ArtixAllMighty/Rpg-Addon-Beastmaster/wiki/Items)  
 
-[Download]  
+[Download](https://github.com/ArtixAllMighty/Rpg-Addon-Beastmaster/wiki/Download)  
