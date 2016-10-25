@@ -1,6 +1,6 @@
 # Rough Fur
 
-Rough Fur is mainly used to craft [Feral Leather]()  
+Rough Fur is mainly used to craft [Feral Leather](https://github.com/ArtixAllMighty/Rpg-Beastmaster/wiki/Feral-Leather)  
 
 Rough Fur is obtained by [luring](https://github.com/ArtixAllMighty/Rpg-Addon-Beastmaster/wiki/Luring) animals, and succeeding in taking some fur of their body (2/3 drop rate).  
 
