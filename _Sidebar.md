@@ -1,0 +1,6 @@
+[Home](https://github.com/ArtixAllMighty/Rpg-Addon-Beastmaster/wiki)
+* [New Lure Mechanic](https://github.com/ArtixAllMighty/Rpg-Addon-Beastmaster/wiki/Luring)  
+* [The Beastmaster](https://github.com/ArtixAllMighty/Rpg-Addon-Beastmaster/wiki/BeastMaster)  
+* [Items](https://github.com/ArtixAllMighty/Rpg-Addon-Beastmaster/wiki/Items)  
+* [Pets](https://github.com/ArtixAllMighty/Rpg-Addon-Beastmaster/wiki/Pets)  
+* [Download](https://github.com/ArtixAllMighty/Rpg-Addon-Beastmaster/wiki/Download)  
