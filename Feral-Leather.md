@@ -12,4 +12,5 @@ The BeastMaster Armor is crafted with the Feral Leather
 
 ## Armor
 _crafted like any other armor_  
+_A full set is concidered the 4 armor pieces. Claws excluded_  
 ![](http://i.imgur.com/rP7JiUV.png)
