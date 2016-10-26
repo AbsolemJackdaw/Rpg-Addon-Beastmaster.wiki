@@ -1,14 +1,18 @@
 # Beastmaster Pets
 
-There are 4 different pets you can obtain. Each one of those can be obtained by luring a vanilla mob.  
-The mobs must generally be children with no parent. _(no adult nearby)_  
-Each pet has 4 stats that are unique :  
+There are 4 different pets you can obtain. Each one of those can be obtained by [luring](https://github.com/ArtixAllMighty/Rpg-Addon-Beastmaster/wiki/Luring) a vanilla mob and turning it into a [crystal](https://github.com/ArtixAllMighty/Rpg-Addon-Beastmaster/wiki/PetCrystal).  
+Pets are summoned trough the [Pet Whistle](https://github.com/ArtixAllMighty/Rpg-Addon-Beastmaster/wiki/Whistle).  
+Generally, the mob to be tamed/caught must be a child with no parent. _(no adult nearby)_  
+
+## Stats
+
+
+Pets have 4 unique stats :  
 * Attack
 * Health
 * Speed
 * Health Regen  
 
-## Stats
 _stats are represented at level 0 and level 200_  
 _health is expressed in full hearts_  
 
