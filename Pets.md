@@ -4,6 +4,15 @@ There are 4 different pets you can obtain. Each one of those can be obtained by 
 Pets are summoned trough the [Pet Whistle](https://github.com/ArtixAllMighty/Rpg-Addon-Beastmaster/wiki/Whistle).  
 Generally, the mob to be tamed/caught must be a child with no parent. _(no adult nearby)_  
 
+## Leveling Up
+Pets get experience from killing mobs.  
+every mob results in about 10 exp.  
+If your pet is to weak to attack mobs, you can also feed it animal experience. Hit any kind of animal, and your pet should attack it as well. Animals will result in about 4 experience per kill.
+
+## Naming a Pet
+Simply using a name tag on your pet will rename it.  
+![](http://i.imgur.com/cFouhkp.png)  
+
 ## Stats
 
 
