@@ -1,4 +1,4 @@
-* [Beastmaster Armor](https://github.com/ArtixAllMighty/Rpg-Addon-Beastmaster/wiki/Feral-Leather#Armor)  
+* [Beastmaster Armor](https://github.com/ArtixAllMighty/Rpg-Addon-Beastmaster/wiki/Feral-Leather#armor)  
 * [Feral Leather](https://github.com/ArtixAllMighty/Rpg-Addon-Beastmaster/wiki/Feral-Leather)  
 * [Feral Claw (weapon)](https://github.com/ArtixAllMighty/Rpg-Addon-Beastmaster/wiki/Feral-Claw)  
 * [Animal Lure](https://github.com/ArtixAllMighty/Rpg-Addon-Beastmaster/wiki/Lure)  
