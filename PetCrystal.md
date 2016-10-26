@@ -12,3 +12,7 @@ Pets can be summoned with the [Pet Whistle](https://github.com/ArtixAllMighty/Rp
 * Rooster (from chicken)
 
 _the empty crystal is unobtainable in survival, and serves no purpose_
+
+## Info Tag on Itemstacks
+Itemstacks will show the current level of the pet it has stacked.  
+![](http://i.imgur.com/9vdJZah.png)
